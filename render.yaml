@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: last-zone
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
